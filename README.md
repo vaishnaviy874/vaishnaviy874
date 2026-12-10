@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:061923,25:073F43,55:087F76,80:285C78,100:38345F&text=VAISHNAVI%20YADAV&fontSize=46&fontColor=E8FFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20WEB%20DEVELOPER%7C%20ASPIRING%20FULL%20STACK%20DEVELOPER&descSize=15&descColor=B5F3E8&descAlignY=59&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:061923,25:073F43,55:087F76,80:285C78,100:38345F&text=VAISHNAVI%20YADAV&fontSize=46&fontColor=E8FFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20WEB%20DEVELOPER%20%7C%20ASPIRING%20FULL%20STACK%20DEVELOPER&descSize=15&descColor=B5F3E8&descAlignY=59&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=6CE7C6&center=true&vCenter=true&width=650&lines=Python;Web+Developement;Exploring+Full+Stack+Development;Building+Ideas+Into+Reality;Always+Learning.+Always+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=6CE7C6&center=true&vCenter=true&width=650&lines=Python+Developer;Web+Developer;Exploring+Full+Stack+Development;Building+Ideas+Into+Reality;Always+Learning.+Always+Growing." />
 
 <br/><br/>
 
@@ -19,7 +19,7 @@
 
 <div align="center">
 
-### ◈ THE PERSON BEHIND THE CODE  ◈
+### ◈ THE PERSON BEHIND THE CODE ◈
 
 </div>
 
@@ -49,32 +49,28 @@ Hi! I'm **Vaishnavi Yadav**, a third-year Information Technology undergraduate w
 ---
 
 
-
 <div align="center">
 
 <h2>◈ GITHUB OVERVIEW</h2>
 
 <br/>
 
-<img width="47%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=vaishnaviy874&show_icons=true&hide_border=true&bg_color=0B1B25&title_color=6CE7C6&text_color=D0E4EA&icon_color=56CDB8" />
+<a href="https://github.com/vaishnaviy874?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-087F76?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img width="47%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=vaishnaviy874&layout=compact&hide_border=true&bg_color=0B1B25&title_color=6CE7C6&text_color=D0E4EA" />
+<a href="https://github.com/vaishnaviy874?tab=stars">
+<img src="https://img.shields.io/badge/MY-STARRED%20PROJECTS-263F4A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-</div>
+<br/><br/>
 
-
-
----
-
-<div align="center">
-
-### ◈ CONTRIBUTION JOURNEY
-
-*Consistency creates progress.*
-
-<img width="100%" src="https://raw.githubusercontent.com/vaishnaviy874/vaishnaviy874/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+<a href="https://github.com/vaishnaviy874">
+**View my GitHub profile and contributions →**
+</a>
 
 </div>
+
 
 ---
 
@@ -101,7 +97,3 @@ Open to learning, collaboration and exciting opportunities.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:38345F,40:285C78,75:087F76,100:061923"/>
 
 </div>
-
-
-
-
