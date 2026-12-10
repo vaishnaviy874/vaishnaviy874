@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:061923,25:073F43,55:087F76,80:285C78,100:38345F&text=VAISHNAVI%20YADAV&fontSize=46&fontColor=E8FFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20WEB%20DEVELOPMENT&descSize=15&descColor=B5F3E8&descAlignY=59&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:061923,25:073F43,55:087F76,80:285C78,100:38345F&text=VAISHNAVI%20YADAV&fontSize=46&fontColor=E8FFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%7C%20WEB%20DEVELOPER%7C%20ASPIRING%20FULL%20STACK%20DEVELOPER&descSize=15&descColor=B5F3E8&descAlignY=59&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=6CE7C6&center=true&vCenter=true&width=650&lines=Python+Developer;Exploring+Web+Development;Building+Ideas+Into+Reality;Always+Learning.+Always+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=6CE7C6&center=true&vCenter=true&width=650&lines=Python;Web+Developement;Exploring+Full+Stack+Development;Building+Ideas+Into+Reality;Always+Learning.+Always+Growing." />
 
 <br/><br/>
 
@@ -19,13 +19,13 @@
 
 <div align="center">
 
-### ◈ THE PERSON BEHIND THE CODE
+### ◈ THE PERSON BEHIND THE CODE  ◈
 
 </div>
 
 Hi! I'm **Vaishnavi Yadav**, a third-year Information Technology undergraduate who enjoys exploring technology, developing applications and learning how software works.
 
-- 🎓 B.Tech Information Technology
+- 🎓 B.Tech Information Technology from Ajay Kumar Garg Engineering College
 - 🐍 Python Developer
 - 🌐 Interested in Web Development
 - 💻 Exploring Software Development
@@ -48,23 +48,21 @@ Hi! I'm **Vaishnavi Yadav**, a third-year Information Technology undergraduate w
 
 ---
 
+
+
 <div align="center">
 
-### ◈ GITHUB OVERVIEW
+<h2>◈ GITHUB OVERVIEW</h2>
 
 <br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=vaishnaviy874&show_icons=true&hide_border=true&bg_color=0B1B25&title_color=6CE7C6&text_color=D0E4EA&icon_color=56CDB8&rank_icon=github"/>
+<img width="47%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=vaishnaviy874&show_icons=true&hide_border=true&bg_color=0B1B25&title_color=6CE7C6&text_color=D0E4EA&icon_color=56CDB8" />
 
-<br/><br/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnaviy874&layout=compact&hide_border=true&bg_color=0B1B25&title_color=6CE7C6&text_color=D0E4EA"/>
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=vaishnaviy874&theme=transparent&hide_border=true&background=0B1B25&ring=6CE7C6&fire=56CDB8&currStreakLabel=6CE7C6&sideLabels=D0E4EA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=91AEB8"/>
+<img width="47%" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=vaishnaviy874&layout=compact&hide_border=true&bg_color=0B1B25&title_color=6CE7C6&text_color=D0E4EA" />
 
 </div>
+
+
 
 ---
 
